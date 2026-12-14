@@ -5,23 +5,23 @@ class Dots < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/emsrdl/dots/releases/download/v0.7.0/dots-v0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ca8d9b3c56a8f28d96bbda5c65363f1acc75248a6b60cee14c5007731b0a0234"
+      url "https://github.com/emsrdl/dots/releases/download/v0.8.0/dots-v0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "093a13e5f94c8fcd4360ea2188e10a5834b3fe48666ed83afbb1060a95b6dcc1"
     end
     on_intel do
-      url "https://github.com/emsrdl/dots/releases/download/v0.7.0/dots-v0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f0a9857098bb9b05443c21563dbe1e604826ffbf710b0caeb3a861a0e06979f1"
+      url "https://github.com/emsrdl/dots/releases/download/v0.8.0/dots-v0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ddb6c924cb9c553ee6a1c19e291345dfc671070a618498423cbf9b622203f3d8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/emsrdl/dots/releases/download/v0.7.0/dots-v0.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "786cdb95b9fb690343f3d0ba4469c99f4659da0ac2482cd1f432f2aaab87b296"
+      url "https://github.com/emsrdl/dots/releases/download/v0.8.0/dots-v0.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "46d54e5d18f7d7828c5eb1dbe74fb6313e525fd19c1cc32ef257c84fa92b362e"
     end
     on_intel do
-      url "https://github.com/emsrdl/dots/releases/download/v0.7.0/dots-v0.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "61adb741cdde2a9b501351641ce44bc62f62e8b4d14e42f66c783eccc6bde0f9"
+      url "https://github.com/emsrdl/dots/releases/download/v0.8.0/dots-v0.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0d3c306c9c0812a8f467809c3bab364f8cf3a3b9c3013c202b5566220fb4ac40"
     end
   end
 
